@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Annealing Drug Discovery",
+  "description": "An advanced platform to predict Blood-Brain Barrier Permeability (BBBP) and simulate Quantum Annealing optimization for selecting the best drug candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
