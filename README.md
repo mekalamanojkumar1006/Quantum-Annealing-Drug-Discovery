@@ -3,6 +3,9 @@
 
 
 PUBLIC LINK :- https://quantum-annealing-drug-discovery.onrender.com
+TEAM M.MANOJ KUMAR,CH.S.C.S.S.SRIJA
+COLLAGE CENTURION UNIVERSITY 
+
 Quantum Annealing for Drug Discovery (QADD) is a cutting-edge hybrid platform designed to accelerate drug candidate identification, verify blood-brain barrier (BBB) permeability, and optimize candidate selections using quantum-inspired Quadratic Unconstrained Binary Optimization (QUBO) algorithms.
 
 This repository serves as a B.Tech final-year project showcase, integrating advanced machine learning classifiers (Random Forest, XGBoost, LightGBM) with state-of-the-art physics-inspired annealing to solve the challenging high-dimensional optimization problems of early-stage pharmaceutical discovery.
